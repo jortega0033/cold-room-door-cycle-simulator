@@ -1,0 +1,7 @@
+[project]
+name = "cold-room-door-cycle-simulator"
+description = "Cold-room loading and door-cycle comparison"
+version = "0.1.0"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
